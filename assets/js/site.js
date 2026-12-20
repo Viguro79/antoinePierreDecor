@@ -25,11 +25,8 @@ const fallbackContent = {
   constructionService3: 'Murets et éléments décoratifs',
 
   serviceAreaTitle: 'Secteur d’intervention',
-  serviceAreaDescription: 'La Roë, en Mayenne, au cœur d’un secteur qui s’étend aux départements voisins.',
-  serviceAreaDepartments: 'Loire-Atlantique · Ille-et-Vilaine · Maine-et-Loire',
-  mapMayenneLabel: 'Mayenne',
-  mapNeighborsLabel: 'Départements limitrophes',
-  mapRoeLabel: 'La Roë',
+  serviceAreaDescription: 'La Roë, au cœur d’un secteur qui s’étend aux départements voisins.',
+  serviceAreaDepartments: 'Mayenne · Loire-Atlantique · Ille-et-Vilaine · Maine-et-Loire',
   serviceAreaMapAlt: 'Carte centrée sur La Roë en Mayenne. La Mayenne, la Loire-Atlantique, l’Ille-et-Vilaine et le Maine-et-Loire sont mis en évidence.',
 
   contactTitle: 'Imaginons votre<br><em>décor.</em>',

@@ -71,9 +71,6 @@ collections:
           - { label: "Titre — secteur d’intervention", name: "serviceAreaTitle", widget: "string" }
           - { label: "Introduction — secteur d’intervention", name: "serviceAreaDescription", widget: "text" }
           - { label: "Départements du secteur", name: "serviceAreaDepartments", widget: "string" }
-          - { label: "Libellé Mayenne — carte", name: "mapMayenneLabel", widget: "string", required: false }
-          - { label: "Libellé départements limitrophes — carte", name: "mapNeighborsLabel", widget: "string", required: false }
-          - { label: "Libellé La Roë — carte", name: "mapRoeLabel", widget: "string", required: false }
           - { label: "Texte alternatif — carte", name: "serviceAreaMapAlt", widget: "text", required: false }
           - { label: "Texte tout en bas du site", name: "footerLine", widget: "string" }
 
