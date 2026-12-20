@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-labelledby="title">
+  <title id="title">Illustration d’un salon et de son mur imitation pierre</title>
+  <defs>
+    <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#eadfd0"/><stop offset="1" stop-color="#b7a18a"/></linearGradient>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#f5eee3"/><stop offset="1" stop-color="#d0c0aa"/></linearGradient>
+    <pattern id="stone" width="260" height="160" patternUnits="userSpaceOnUse">
+      <rect width="260" height="160" fill="#b19d86"/>
+      <path d="M-12 4 90 2 102 70 53 77 -8 69ZM109 3 251 5 263 69 209 76 108 70ZM-8 82 49 83 59 151 -5 158ZM65 84 189 82 198 153 70 157ZM207 84 264 82 266 151 206 156Z" fill="#ded0bb" stroke="#9f8a73" stroke-width="5"/>
+      <path d="m7 20 49 1M120 24l42-3M86 108l66-2M218 106l28-3" stroke="#c1ad96" stroke-width="3" opacity=".8"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="1200" fill="url(#light)"/>
+  <path d="M0 0H705V835H0Z" fill="url(#stone)"/>
+  <path d="M705 0H1000V835H705Z" fill="url(#wall)"/>
+  <path d="M0 835H1000V1200H0Z" fill="#c1a98c"/>
+  <path d="M0 842H1000" stroke="#a1886b" stroke-width="10"/>
+  <rect x="93" y="193" width="215" height="319" fill="#eee6d9" stroke="#705d4b" stroke-width="15"/>
+  <rect x="110" y="211" width="181" height="285" fill="#c5cfca"/>
+  <path d="M201 211V496M110 355H291" stroke="#ece5d9" stroke-width="10"/>
+  <rect x="396" y="447" width="236" height="244" fill="#cfbca2" stroke="#8a755d" stroke-width="8"/>
+  <rect x="431" y="491" width="166" height="162" fill="#3d3932"/>
+  <path d="M448 636q32-28 55-10 38-70 60 0 15-14 25 10" fill="#ad7242"/>
+  <rect x="375" y="430" width="281" height="22" fill="#87725a"/>
+  <path d="M107 844c0-55 36-87 89-87h302c55 0 90 32 90 87v104H107Z" fill="#e7dfd1" stroke="#c9bbaa" stroke-width="5"/>
+  <rect x="83" y="848" width="530" height="106" rx="22" fill="#e4d9c9" stroke="#c5b5a4" stroke-width="5"/>
+  <path d="M110 954h22v48h-22zm448 0h22v48h-22z" fill="#7b6650"/>
+  <path d="M222 850v103m156-103v103" stroke="#c4b4a1" stroke-width="4"/>
+  <ellipse cx="527" cy="1075" rx="235" ry="45" fill="#e5dac8" opacity=".75"/>
+  <rect x="430" y="1018" width="225" height="25" rx="8" fill="#795e43"/><path d="m449 1043-18 75m201-75 20 75" stroke="#715a43" stroke-width="12"/>
+  <path d="M793 816v-225m0 126q-62-20-83-96m83 70q68-24 82-95" fill="none" stroke="#6e765c" stroke-width="10"/>
+  <path d="M793 677q-79 11-95-58 61-6 95 58m3-26q49-78 91-59-6 56-91 59m-3 88q-56 3-73-46 50-9 73 46" fill="#7c876c"/>
+  <path d="M752 804h82l-12 81h-58Z" fill="#a98260"/>
+</svg>

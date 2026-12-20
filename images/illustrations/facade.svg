@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-labelledby="title">
+  <title id="title">Illustration d’une façade au décor imitation pierre</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dce0d9"/><stop offset="1" stop-color="#f2eee3"/></linearGradient>
+    <pattern id="blocks" width="240" height="138" patternUnits="userSpaceOnUse">
+      <rect width="240" height="138" fill="#b8a894"/>
+      <path d="M0 5 90 4 96 62 0 66ZM104 5 236 4 241 64 107 64ZM-4 75 52 74 58 134 0 134ZM65 75 185 72 192 134 65 135ZM200 74h45v62h-45Z" fill="#ddd0bd" stroke="#aa9780" stroke-width="5"/>
+      <path d="M16 23h39m64-4h66M80 95h57m69-4h24" stroke="#c7b7a2" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="1200" fill="url(#sky)"/>
+  <rect y="1015" width="1000" height="185" fill="#b9ae96"/>
+  <path d="M80 1018V357L482 199l421 158v661Z" fill="url(#blocks)" stroke="#a3927b" stroke-width="8"/>
+  <path d="M49 368 480 183l456 185-19 28L480 225 67 397Z" fill="#766452"/>
+  <path d="M371 1017V721c0-72 49-115 111-115s111 43 111 115v296Z" fill="#72624f"/>
+  <path d="M390 1017V727c0-60 40-100 92-100s92 40 92 100v290Z" fill="#54483c"/>
+  <path d="M482 630v386" stroke="#9c8870" stroke-width="5"/><circle cx="461" cy="827" r="7" fill="#c8a166"/>
+  <path d="M365 726c0-155 234-155 234 0" fill="none" stroke="#efe6d7" stroke-width="17"/>
+  <g fill="#aab5ad" stroke="#735f4a" stroke-width="13"><rect x="170" y="453" width="145" height="205"/><rect x="670" y="453" width="145" height="205"/></g>
+  <g stroke="#f3ece0" stroke-width="8"><path d="M243 456v200m-70-100h139M742 456v200m-70-100h139"/></g>
+  <path d="M141 664h201M642 664h201" stroke="#aa9378" stroke-width="14"/>
+  <path d="M0 1050q75-90 167-48 65-96 143 4 75-49 125 47H0m1000-5q-78-100-164-50-74-83-139 1-72-42-129 49Z" fill="#849079"/>
+  <path d="M0 1091q90-55 166 0t166-3q87-44 154 3m514 0q-95-55-173 0t-170-3q-81-45-155 3" fill="none" stroke="#6d8068" stroke-width="12"/>
+  <path d="M440 1019h86l49 181H383Z" fill="#d8c9b3"/>
+</svg>

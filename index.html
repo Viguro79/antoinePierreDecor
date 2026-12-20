@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f1eb">
+    <meta name="description" content="Antoine Pierre Décor : l’art de l’enduit imitation pierre. Un décor minéral élégant, réalisé sur mesure pour votre intérieur et vos extérieurs.">
+    <title>Antoine Pierre Décor — L’art de l’enduit imitation pierre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/identity.css">
+  </head>
+  <body>
+    <div class="announcement" data-content="announcement"></div>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="Accueil Antoine Pierre Décor">
+        <img id="site-logo" class="brand-logo" data-image="logo" src="logo.jpg" alt="Antoine Pierre Décor — l’art de l’enduit imitation pierre">
+      </a>
+      <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#savoir-faire">Savoir-faire</a><a href="#histoire">À propos</a>
+        <details class="nav-dropdown">
+          <summary>Réalisations</summary>
+          <div class="nav-submenu">
+            <a href="#realisations-interieur" data-gallery-filter="interior">Intérieur</a>
+            <a href="#realisations-exterieur" data-gallery-filter="exterior">Extérieur</a>
+            <a href="#realisations-avant-apres" data-gallery-filter="beforeAfter">Avant / après</a>
+          </div>
+        </details>
+        <a href="#construction-neuve">Construction neuve</a>
+        <a href="#contact" class="nav-contact">Parlons de votre projet <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-content="heroEyebrow"></span></p>
+          <h1 data-html="heroTitle">L’élégance de la pierre,<br><em>le geste en plus.</em></h1>
+          <p class="hero-description" data-content="heroDescription"></p>
+          <a class="button button-dark" href="#realisations"><span data-content="heroButton"></span><span class="button-arrow">↗</span></a>
+          <div class="hero-note"><span class="note-star">✳</span><span data-content="heroNote"></span></div>
+        </div>
+        <div class="hero-image-wrap">
+          <img class="hero-image" data-image="heroImage" src="logo.jpg" alt="Antoine Pierre Décor">
+          <div class="image-caption"><span data-content="heroImageCaption"></span><span>—</span><span data-content="heroImageLocation"></span></div>
+          <span class="hero-stamp" aria-hidden="true">EFFET<br>PIERRE<br>UNIQUE <span>✳</span></span>
+        </div>
+        <a class="scroll-cue" href="#savoir-faire"><span>FAITES DÉFILER</span><span>↓</span></a>
+      </section>
+
+      <section class="intro section-pad" id="savoir-faire">
+        <div class="section-label"><span>01</span><span class="label-line"></span><span>LE SAVOIR-FAIRE</span></div>
+        <div class="intro-content"><p class="eyebrow" data-content="introEyebrow"></p><h2 data-html="introTitle">Un effet pierre<br><em>qui vous ressemble.</em></h2><p class="intro-description" data-content="introDescription"></p></div>
+        <div class="services-grid" id="services-grid"></div>
+      </section>
+
+      <section class="about" id="histoire">
+        <div class="about-image-wrap"><img data-image="aboutImage" src="logo.jpg" alt="Antoine Pierre Décor" loading="lazy"><span class="about-image-tag" data-content="aboutImageCaption"></span></div>
+        <div class="about-content"><div class="section-label light"><span>02</span><span class="label-line"></span><span>QUI JE SUIS</span></div><p class="eyebrow" data-content="aboutEyebrow"></p><h2 data-html="aboutTitle">La matière prend<br><em>du caractère.</em></h2><div class="about-copy" data-html="aboutText"></div></div>
+      </section>
+
+      <section class="projects section-pad" id="realisations">
+        <div class="section-label"><span>03</span><span class="label-line"></span><span>RÉALISATIONS</span></div>
+        <div class="projects-heading"><div><p class="eyebrow" data-content="projectsEyebrow"></p><h2 data-html="projectsTitle">La pierre en décor,<br><em>à votre image.</em></h2></div><p data-content="projectsDescription"></p></div>
+        <div class="gallery-filters" role="group" aria-label="Filtrer les réalisations">
+          <button type="button" data-gallery-filter="all" aria-pressed="true">Tout</button>
+          <button type="button" data-gallery-filter="interior" aria-pressed="false">Intérieur</button>
+          <button type="button" data-gallery-filter="exterior" aria-pressed="false">Extérieur</button>
+          <button type="button" data-gallery-filter="beforeAfter" aria-pressed="false">Avant / après</button>
+        </div>
+        <section class="project-category" id="realisations-interieur" data-gallery-category="interior">
+          <h3 class="project-category-title">Intérieur</h3>
+          <div class="projects-grid" id="projects-interior"></div>
+          <p class="category-empty" hidden>Aucune photo intérieure pour le moment.</p>
+        </section>
+        <section class="project-category" id="realisations-exterieur" data-gallery-category="exterior">
+          <h3 class="project-category-title">Extérieur</h3>
+          <div class="projects-grid" id="projects-exterior"></div>
+          <p class="category-empty" hidden>Aucune photo extérieure pour le moment.</p>
+        </section>
+        <section class="project-category" id="realisations-avant-apres" data-gallery-category="beforeAfter">
+          <h3 class="project-category-title">Avant / après</h3>
+          <div class="projects-grid" id="projects-before-after"></div>
+          <p class="category-empty" hidden>Aucun avant / après pour le moment.</p>
+        </section>
+      </section>
+
+      <section class="construction-callout" id="construction-neuve">
+        <div class="construction-callout-copy">
+          <p class="eyebrow" data-content="constructionEyebrow">Construction neuve</p>
+          <h2 data-html="constructionTitle">Pensez aux finitions extérieures dès la construction de votre maison !</h2>
+          <p data-content="constructionIntro">Vous faites construire ou venez de terminer le gros œuvre ? C’est le moment idéal pour anticiper vos finitions extérieures !</p>
+          <p data-content="constructionDetails">Une façade soigneusement réalisée, un porche d’entrée mis en valeur ou encore un muret travaillé avec goût… Ce sont ces détails qui donnent du caractère à votre maison et valorisent votre bien immobilier dès le premier jour.</p>
+          <p data-content="constructionBenefit">Faire appel à un professionnel dès la construction, c’est aussi bénéficier d’une meilleure organisation du chantier et d’un résultat harmonieux, durable et parfaitement intégré à votre projet.</p>
+          <p class="construction-callout-services-title" data-content="constructionServicesTitle">Antoine Pierre Décor vous accompagne dans vos projets de finitions extérieures :</p>
+          <ul>
+            <li data-content="constructionService1">Façades complètes</li>
+            <li data-content="constructionService2">Porches et entrées de maison</li>
+            <li data-content="constructionService3">Murets et éléments décoratifs</li>
+          </ul>
+        </div>
+        <div class="construction-callout-details">
+          <p data-html="constructionIntervention">Nous intervenons sur les constructions neuves en <strong>Loire-Atlantique (44)</strong>, <strong>Ille-et-Vilaine (35)</strong> et <strong>Mayenne (53)</strong>, en coordination avec votre constructeur ou votre maître d’œuvre, afin de respecter au mieux le planning de votre chantier.</p>
+          <p class="construction-callout-cta" data-content="constructionCta">✨ N’attendez pas la fin de votre construction pour penser aux finitions : elles font toute la différence !</p>
+          <a class="button button-dark" href="#contact"><span data-content="constructionButton">Parler de mon projet</span> <span class="button-arrow">↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact">
+        <div class="section-label"><span>04</span><span class="label-line"></span><span>FAISONS CONNAISSANCE</span></div>
+        <div class="contact-layout"><div class="contact-copy"><p class="eyebrow" data-content="contactEyebrow"></p><h2 data-html="contactTitle">Imaginons votre<br><em>décor.</em></h2><p data-content="contactDescription"></p><a class="contact-email" data-email-link><span data-content="email"></span><span>↗</span></a><p id="contact-unavailable" hidden>Les coordonnées seront bientôt disponibles.</p><div class="contact-details"><div><span>TÉLÉPHONE</span><a data-phone-link data-content="phone"></a></div><div><span>Localisation</span><p data-content="location"></p></div></div></div>
+          <form class="contact-form" id="contact-form"><label for="name">Votre nom</label><input id="name" name="name" type="text" placeholder="Comment vous appelez-vous ?" required><label for="email">Votre adresse e-mail</label><input id="email" name="email" type="email" placeholder="vous@exemple.fr" required><label for="project">Parlez-moi de votre projet</label><textarea id="project" name="project" rows="4" placeholder="Un mur, une façade, une finition qui vous inspire…" required></textarea><button type="submit" class="button button-dark"><span>Envoyer ma demande</span><span class="button-arrow">↗</span></button><p class="form-note" id="form-note"></p><p class="form-privacy">Votre message ouvrira votre logiciel de messagerie. Aucune donnée n’est stockée sur ce site.</p></form>
+        </div>
+        <div class="service-area">
+          <div class="service-area-copy">
+            <p class="eyebrow">SECTEUR D’INTERVENTION</p>
+            <h3 data-content="serviceAreaTitle">La Roë et les environs</h3>
+            <p data-content="serviceAreaDescription">La Roë, en Mayenne, au cœur d’un secteur qui s’étend aux départements voisins.</p>
+            <div class="service-area-legend" role="group" aria-label="Légende de la carte">
+              <span><i class="legend-swatch legend-swatch--mayenne"></i><span data-content="mapMayenneLabel">Mayenne</span></span>
+              <span><i class="legend-swatch legend-swatch--neighbors"></i><span data-content="mapNeighborsLabel">Départements limitrophes</span></span>
+              <span><i class="legend-marker"></i><span data-content="mapRoeLabel">La Roë</span></span>
+            </div>
+            <p class="service-area-departments" data-content="serviceAreaDepartments">Loire-Atlantique · Ille-et-Vilaine · Maine-et-Loire</p>
+          </div>
+          <figure class="service-area-map">
+            <img src="assets/images/zone-intervention.svg" data-alt="serviceAreaMapAlt" alt="Carte centrée sur La Roë en Mayenne. La Mayenne, la Loire-Atlantique, l’Ille-et-Vilaine et le Maine-et-Loire sont mis en évidence.">
+            <figcaption>Contours : <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">France GeoJSON (IGN / INSEE)</a>. Repère : <a href="https://geo.api.gouv.fr/" target="_blank" rel="noopener">API Géo</a>.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="footer-brand" href="#accueil"><span class="brand-mark"></span><span data-content="brandName"></span></a><span data-content="footerLine"></span><a href="#accueil" class="back-to-top">RETOUR EN HAUT ↑</a></footer>
+    <dialog class="gallery-lightbox" id="gallery-lightbox" aria-label="Photo de réalisation agrandie">
+      <button class="lightbox-close" type="button" aria-label="Fermer la photo">×</button>
+      <img id="lightbox-image" src="logo.jpg" alt="">
+      <p id="lightbox-caption"></p>
+    </dialog>
+    <script src="assets/js/site.js" defer></script>
+  </body>
+</html>

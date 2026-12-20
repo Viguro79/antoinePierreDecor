@@ -1,0 +1,120 @@
+# Remplacez les valeurs VOTRE-NOM-GITHUB et VOTRE-DEPOT après création du dépôt GitHub.
+# Pour la connexion à Sveltia, configurez Sveltia CMS Authenticator puis ajoutez
+# son URL comme propriété base_url sous backend (voir README.md).
+backend:
+  name: github
+  repo: VOTRE-NOM-GITHUB/VOTRE-DEPOT
+  branch: main
+
+site_url: https://VOTRE-NOM-GITHUB.github.io/blogPro
+display_url: https://VOTRE-NOM-GITHUB.github.io/blogPro
+locale: fr
+media_folder: "/images/uploads"
+public_folder: "/images/uploads"
+publish_mode: simple
+
+media_library:
+  name: default
+
+collections:
+  - name: "pages"
+    label: "Contenus du site"
+    files:
+      - name: "site"
+        label: "Ma page d’accueil"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - { label: "Bandeau tout en haut", name: "announcement", widget: "string", required: false }
+          - { label: "Nom affiché du site", name: "brandName", widget: "string" }
+          - { label: "Phrase sous le nom", name: "brandTagline", widget: "string" }
+          - { label: "Logo (facultatif — image ajoutée au dépôt)", name: "logo", widget: "image", required: false }
+          - { label: "Petite phrase au-dessus du titre", name: "heroEyebrow", widget: "string" }
+          - { label: "Grand titre d’accueil", name: "heroTitle", widget: "string", hint: "Vous pouvez utiliser <br> pour aller à la ligne et <em>mot</em> pour mettre un mot en couleur." }
+          - { label: "Texte d’accueil", name: "heroDescription", widget: "text" }
+          - { label: "Texte du bouton d’accueil", name: "heroButton", widget: "string" }
+          - { label: "Petite phrase sous le bouton", name: "heroNote", widget: "string" }
+          - { label: "Photo d’accueil de secours", name: "heroImage", widget: "image", hint: "Cette image est utilisée uniquement si aucune paire avant/après n’est disponible." }
+          - { label: "Légende de la photo d’accueil", name: "heroImageCaption", widget: "string" }
+          - { label: "Lieu affiché sous la photo", name: "heroImageLocation", widget: "string" }
+          - { label: "Phrase au-dessus de la partie savoir-faire", name: "introEyebrow", widget: "string" }
+          - { label: "Titre du savoir-faire", name: "introTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
+          - { label: "Présentation du savoir-faire", name: "introDescription", widget: "text" }
+          - label: "Mes savoir-faire (3 blocs)"
+            name: "services"
+            widget: "list"
+            min: 1
+            max: 3
+            fields:
+              - { label: "Titre", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - { label: "Phrase au-dessus de la présentation", name: "aboutEyebrow", widget: "string" }
+          - { label: "Titre de la présentation", name: "aboutTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
+          - { label: "Mon histoire", name: "aboutText", widget: "text", hint: "Séparez les paragraphes par une ligne vide." }
+          - { label: "Photo de présentation", name: "aboutImage", widget: "image", hint: "Ajoutez ici une photo de vous ou de votre travail." }
+          - { label: "Légende de la photo", name: "aboutImageCaption", widget: "string" }
+          - { label: "Petite signature", name: "aboutSignature", widget: "string" }
+          - { label: "Phrase au-dessus des réalisations", name: "projectsEyebrow", widget: "string" }
+          - { label: "Titre des réalisations", name: "projectsTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
+          - { label: "Introduction aux réalisations", name: "projectsDescription", widget: "text" }
+          - { label: "Phrase au-dessus — construction neuve", name: "constructionEyebrow", widget: "string" }
+          - { label: "Titre — construction neuve", name: "constructionTitle", widget: "string", hint: "Vous pouvez utiliser <br> pour aller à la ligne." }
+          - { label: "Introduction — construction neuve", name: "constructionIntro", widget: "text" }
+          - { label: "Détails — construction neuve", name: "constructionDetails", widget: "text" }
+          - { label: "Avantage professionnel — construction neuve", name: "constructionBenefit", widget: "text" }
+          - { label: "Titre des prestations — construction neuve", name: "constructionServicesTitle", widget: "string" }
+          - { label: "Prestation 1 — construction neuve", name: "constructionService1", widget: "string" }
+          - { label: "Prestation 2 — construction neuve", name: "constructionService2", widget: "string" }
+          - { label: "Prestation 3 — construction neuve", name: "constructionService3", widget: "string" }
+          - { label: "Zones d’intervention — construction neuve", name: "constructionIntervention", widget: "text", hint: "Vous pouvez utiliser <strong>texte</strong> pour mettre les départements en valeur." }
+          - { label: "Phrase finale — construction neuve", name: "constructionCta", widget: "text" }
+          - { label: "Phrase au-dessus du contact", name: "contactEyebrow", widget: "string" }
+          - { label: "Titre de contact", name: "contactTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
+          - { label: "Texte de contact", name: "contactDescription", widget: "text" }
+          - { label: "Adresse e-mail", name: "email", widget: "string", required: false, hint: "Le formulaire de contact apparaît lorsque l’adresse est renseignée." }
+          - { label: "Téléphone", name: "phone", widget: "string", required: false }
+          - { label: "Zone d’intervention", name: "location", widget: "string", required: false }
+          - { label: "Titre — secteur d’intervention", name: "serviceAreaTitle", widget: "string" }
+          - { label: "Introduction — secteur d’intervention", name: "serviceAreaDescription", widget: "text" }
+          - { label: "Départements du secteur", name: "serviceAreaDepartments", widget: "string" }
+          - { label: "Libellé Mayenne — carte", name: "mapMayenneLabel", widget: "string", required: false }
+          - { label: "Libellé départements limitrophes — carte", name: "mapNeighborsLabel", widget: "string", required: false }
+          - { label: "Libellé La Roë — carte", name: "mapRoeLabel", widget: "string", required: false }
+          - { label: "Texte alternatif — carte", name: "serviceAreaMapAlt", widget: "text", required: false }
+          - { label: "Texte du bouton — construction neuve", name: "constructionButton", widget: "string" }
+          - { label: "Texte tout en bas du site", name: "footerLine", widget: "string" }
+
+  - name: "realizations"
+    label: "Galerie des réalisations"
+    files:
+      - name: "realizations"
+        label: "Photos de réalisations"
+        file: "content/realizations.json"
+        format: "json"
+        fields:
+          - label: "Avant / après"
+            name: "beforeAfter"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Nom de la réalisation", name: "title", widget: "string" }
+              - { label: "Texte alternatif avant", name: "beforeAlt", widget: "string", required: false }
+              - { label: "Photo avant", name: "before", widget: "image", required: true, media_folder: "/images/avant_apres", public_folder: "/images/avant_apres" }
+              - { label: "Texte alternatif après", name: "afterAlt", widget: "string", required: false }
+              - { label: "Photo après", name: "after", widget: "image", required: true, media_folder: "/images/avant_apres", public_folder: "/images/avant_apres" }
+          - label: "Réalisations intérieures"
+            name: "interior"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Nom de la réalisation", name: "title", widget: "string" }
+              - { label: "Photo", name: "image", widget: "image", required: true, media_folder: "/images/interieur", public_folder: "/images/interieur" }
+              - { label: "Texte alternatif", name: "alt", widget: "string", required: false }
+          - label: "Réalisations extérieures"
+            name: "exterior"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Nom de la réalisation", name: "title", widget: "string" }
+              - { label: "Photo", name: "image", widget: "image", required: true, media_folder: "/images/exterieur", public_folder: "/images/exterieur" }
+              - { label: "Texte alternatif", name: "alt", widget: "string", required: false }

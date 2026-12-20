@@ -1,0 +1,85 @@
+{
+  "beforeAfter": [
+    {
+      "title": "Vieille grange",
+      "before": "images/avant_apres/realisation1_avant.jpg",
+      "after": "images/avant_apres/realisation1_apres.jpg"
+    },
+    {
+      "title": "Maison moderne",
+      "before": "images/avant_apres/maison_avant.jpg",
+      "after": "images/avant_apres/maison_apres.jpg"
+    },
+    {
+      "title": "Longère rénovée",
+      "before": "images/avant_apres/maison2_avant.jpg",
+      "after": "images/avant_apres/maison2_apres.jpg"
+    },
+    {
+      "title": "Rénovation de façade",
+      "before": "images/avant_apres/maison3_avant.jpg",
+      "after": "images/avant_apres/maison3_apres.jpg"
+    },
+    {
+      "title": "Rénovation de mur intérieur",
+      "before": "images/avant_apres/real2_avant.jpg",
+      "after": "images/avant_apres/real2_apres.jpg"
+    },
+    {
+      "title": "Vieille maison",
+      "before": "images/avant_apres/VieilleMaison_avant.jpg",
+      "after": "images/avant_apres/VieilleMaison_apres.jpg"
+    },
+    {
+      "title": "Un nouveau charme",
+      "before": "images/avant_apres/unCharmeNouveau_avant.jpg",
+      "after": "images/avant_apres/unCharmeNouveau_apres.jpg"
+    },
+    {
+      "title": "Ancienne grange",
+      "before": "images/avant_apres/AncienneGrange_avant.jpg",
+      "after": "images/avant_apres/AncienneGrange_apres.jpg"
+    },
+    {
+      "title": "Maison bretonne",
+      "before": "images/avant_apres/maisonBretonne_avant.jpg",
+      "after": "images/avant_apres/maisonBretonne_apres.jpg"
+    }
+  ],
+  "interior": [
+    {
+      "title": "Chambre",
+      "image": "images/interieur/chambre.jpg"
+    },
+    {
+      "title": "Cheminée",
+      "image": "images/interieur/cheminee.jpg"
+    },
+    {
+      "title": "Douche",
+      "image": "images/interieur/douche.jpg"
+    },
+    {
+      "title": "Porte",
+      "image": "images/interieur/Real3_interieur.jpg"
+    },
+    {
+      "title": "Mur de cuisine",
+      "image": "images/interieur/cuisine.jpg"
+    },
+    {
+      "title": "Salon",
+      "image": "images/interieur/salon.jpg"
+    }
+  ],
+  "exterior": [
+    {
+      "title": "Style ancien",
+      "image": "images/exterieur/realisation4_exterieur.jpg"
+    },
+    {
+      "title": "Style moderne",
+      "image": "images/exterieur/realisation6_ext.jpg"
+    }
+  ]
+}
