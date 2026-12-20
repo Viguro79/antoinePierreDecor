@@ -5,7 +5,6 @@ const fallbackContent = {
   heroTitle: 'L’élégance de la pierre,<br><em>le geste en plus.</em>',
   heroDescription: 'Je transforme vos murs, façades et espaces de vie grâce à l’enduit imitation pierre : un décor minéral façonné à la main, adapté à votre style et à votre projet.',
   heroButton: 'DÉCOUVRIR LES RÉALISATIONS',
-  heroNote: 'Le charme de la pierre, le savoir-faire du geste.',
   heroImageCaption: 'L’art de l’enduit imitation pierre', heroImageLocation: 'Antoine Pierre Décor',
   introEyebrow: 'L’ART DE L’ENDUIT IMITATION PIERRE',
   introTitle: 'Un effet pierre<br><em>qui vous ressemble.</em>',

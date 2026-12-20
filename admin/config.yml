@@ -33,7 +33,6 @@ collections:
           - { label: "Grand titre d’accueil", name: "heroTitle", widget: "string", hint: "Vous pouvez utiliser <br> pour aller à la ligne et <em>mot</em> pour mettre un mot en couleur." }
           - { label: "Texte d’accueil", name: "heroDescription", widget: "text" }
           - { label: "Texte du bouton d’accueil", name: "heroButton", widget: "string" }
-          - { label: "Petite phrase sous le bouton", name: "heroNote", widget: "string" }
           - { label: "Photo d’accueil de secours", name: "heroImage", widget: "image", hint: "Cette image est utilisée uniquement si aucune paire avant/après n’est disponible." }
           - { label: "Légende de la photo d’accueil", name: "heroImageCaption", widget: "string" }
           - { label: "Lieu affiché sous la photo", name: "heroImageLocation", widget: "string" }
