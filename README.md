@@ -18,7 +18,7 @@ Site vitrine français, léger et sans outil technique à installer pour la pers
 
 1. Ouvrez `https://VOTRE-NOM-GITHUB.github.io/blogPro/admin/`.
 2. Connectez-vous avec GitHub et autorisez Sveltia CMS via l’authentificateur configuré.
-3. Ouvrez **Contenus du site → Ma page d’accueil** pour modifier les textes, le logo et les photos de présentation.
+3. Ouvrez **Contenus du site → Ma page d’accueil** pour modifier les textes, le logo et les informations du secteur d’intervention affiché dans **Qui je suis**.
 4. Pour les photos de chantiers, ouvrez **Galerie des réalisations → Photos de réalisations**. Ajoutez les avant/après par paire dans **Avant / après**, et les photos seules dans **Réalisations intérieures** ou **Réalisations extérieures**. La première paire avant/après sert aussi de slider dans le bandeau d’accueil. Vous pouvez donner un nom à chaque réalisation et renseigner les textes alternatifs.
 5. Cliquez sur **Enregistrer** puis **Publier** dans chaque écran modifié.
 6. GitHub met le site à jour automatiquement en une ou deux minutes. Vous pouvez suivre l’avancement dans l’onglet **Actions** ; aucune connaissance du code n’est nécessaire pour ces modifications quotidiennes.

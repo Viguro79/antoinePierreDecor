@@ -37,7 +37,6 @@
     <main>
       <section class="hero" id="accueil">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span><span data-content="heroEyebrow"></span></p>
           <h1 data-html="heroTitle">L’élégance de la pierre,<br><em>le geste en plus.</em></h1>
           <p class="hero-description" data-content="heroDescription"></p>
           <a class="button button-dark" href="#realisations"><span data-content="heroButton"></span><span class="button-arrow">↗</span></a>
@@ -52,18 +51,33 @@
 
       <section class="intro section-pad" id="savoir-faire">
         <div class="section-label"><span>01</span><span class="label-line"></span><span>LE SAVOIR-FAIRE</span></div>
-        <div class="intro-content"><p class="eyebrow" data-content="introEyebrow"></p><h2 data-html="introTitle">Un effet pierre<br><em>qui vous ressemble.</em></h2><p class="intro-description" data-content="introDescription"></p></div>
+        <div class="intro-content"><h2 data-html="introTitle">Un effet pierre<br><em>qui vous ressemble.</em></h2><p class="intro-description" data-content="introDescription"></p></div>
         <div class="services-grid" id="services-grid"></div>
       </section>
 
       <section class="about" id="histoire">
-        <div class="about-image-wrap"><img data-image="aboutImage" src="logo.jpg" alt="Antoine Pierre Décor" loading="lazy"><span class="about-image-tag" data-content="aboutImageCaption"></span></div>
-        <div class="about-content"><div class="section-label light"><span>02</span><span class="label-line"></span><span>QUI JE SUIS</span></div><p class="eyebrow" data-content="aboutEyebrow"></p><h2 data-html="aboutTitle">La matière prend<br><em>du caractère.</em></h2><div class="about-copy" data-html="aboutText"></div></div>
+        <div class="service-area">
+          <div class="service-area-copy">
+            <h3 data-content="serviceAreaTitle">La Roë et les environs</h3>
+            <p data-content="serviceAreaDescription">La Roë, en Mayenne, au cœur d’un secteur qui s’étend aux départements voisins.</p>
+            <div class="service-area-legend" role="group" aria-label="Légende de la carte">
+              <span><i class="legend-swatch legend-swatch--mayenne"></i><span data-content="mapMayenneLabel">Mayenne</span></span>
+              <span><i class="legend-swatch legend-swatch--neighbors"></i><span data-content="mapNeighborsLabel">Départements limitrophes</span></span>
+              <span><i class="legend-marker"></i><span data-content="mapRoeLabel">La Roë</span></span>
+            </div>
+            <p class="service-area-departments" data-content="serviceAreaDepartments">Loire-Atlantique · Ille-et-Vilaine · Maine-et-Loire</p>
+          </div>
+          <figure class="service-area-map">
+            <img src="assets/images/zone-intervention.svg" data-alt="serviceAreaMapAlt" alt="Carte centrée sur La Roë en Mayenne. La Mayenne, la Loire-Atlantique, l’Ille-et-Vilaine et le Maine-et-Loire sont mis en évidence.">
+            <figcaption>Contours : <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">France GeoJSON (IGN / INSEE)</a>. Repère : <a href="https://geo.api.gouv.fr/" target="_blank" rel="noopener">API Géo</a>.</figcaption>
+          </figure>
+        </div>
+        <div class="about-content"><div class="section-label light"><span>02</span><span class="label-line"></span><span>QUI JE SUIS</span></div><h2 data-html="aboutTitle">La matière prend<br><em>du caractère.</em></h2><div class="about-copy" data-html="aboutText"></div></div>
       </section>
 
       <section class="projects section-pad" id="realisations">
         <div class="section-label"><span>03</span><span class="label-line"></span><span>RÉALISATIONS</span></div>
-        <div class="projects-heading"><div><p class="eyebrow" data-content="projectsEyebrow"></p><h2 data-html="projectsTitle">La pierre en décor,<br><em>à votre image.</em></h2></div><p data-content="projectsDescription"></p></div>
+        <div class="projects-heading"><div><h2 data-html="projectsTitle">La pierre en décor,<br><em>à votre image.</em></h2></div><p data-content="projectsDescription"></p></div>
         <div class="gallery-filters" role="group" aria-label="Filtrer les réalisations">
           <button type="button" data-gallery-filter="all" aria-pressed="true">Tout</button>
           <button type="button" data-gallery-filter="interior" aria-pressed="false">Intérieur</button>
@@ -89,7 +103,6 @@
 
       <section class="construction-callout" id="construction-neuve">
         <div class="construction-callout-copy">
-          <p class="eyebrow" data-content="constructionEyebrow">Construction neuve</p>
           <h2 data-html="constructionTitle">Pensez aux finitions extérieures dès la construction de votre maison !</h2>
           <p data-content="constructionIntro">Vous faites construire ou venez de terminer le gros œuvre ? C’est le moment idéal pour anticiper vos finitions extérieures !</p>
           <p data-content="constructionDetails">Une façade soigneusement réalisée, un porche d’entrée mis en valeur ou encore un muret travaillé avec goût… Ce sont ces détails qui donnent du caractère à votre maison et valorisent votre bien immobilier dès le premier jour.</p>
@@ -110,25 +123,8 @@
 
       <section class="contact section-pad" id="contact">
         <div class="section-label"><span>04</span><span class="label-line"></span><span>FAISONS CONNAISSANCE</span></div>
-        <div class="contact-layout"><div class="contact-copy"><p class="eyebrow" data-content="contactEyebrow"></p><h2 data-html="contactTitle">Imaginons votre<br><em>décor.</em></h2><p data-content="contactDescription"></p><a class="contact-email" data-email-link><span data-content="email"></span><span>↗</span></a><p id="contact-unavailable" hidden>Les coordonnées seront bientôt disponibles.</p><div class="contact-details"><div><span>TÉLÉPHONE</span><a data-phone-link data-content="phone"></a></div><div><span>Localisation</span><p data-content="location"></p></div></div></div>
+        <div class="contact-layout"><div class="contact-copy"><h2 data-html="contactTitle">Imaginons votre<br><em>décor.</em></h2><p data-content="contactDescription"></p><a class="contact-email" data-email-link><span data-content="email"></span><span>↗</span></a><p id="contact-unavailable" hidden>Les coordonnées seront bientôt disponibles.</p><div class="contact-details"><div><span>TÉLÉPHONE</span><a data-phone-link data-content="phone"></a></div><div><span>Localisation</span><p data-content="location"></p></div></div></div>
           <form class="contact-form" id="contact-form"><label for="name">Votre nom</label><input id="name" name="name" type="text" placeholder="Comment vous appelez-vous ?" required><label for="email">Votre adresse e-mail</label><input id="email" name="email" type="email" placeholder="vous@exemple.fr" required><label for="project">Parlez-moi de votre projet</label><textarea id="project" name="project" rows="4" placeholder="Un mur, une façade, une finition qui vous inspire…" required></textarea><button type="submit" class="button button-dark"><span>Envoyer ma demande</span><span class="button-arrow">↗</span></button><p class="form-note" id="form-note"></p><p class="form-privacy">Votre message ouvrira votre logiciel de messagerie. Aucune donnée n’est stockée sur ce site.</p></form>
-        </div>
-        <div class="service-area">
-          <div class="service-area-copy">
-            <p class="eyebrow">SECTEUR D’INTERVENTION</p>
-            <h3 data-content="serviceAreaTitle">La Roë et les environs</h3>
-            <p data-content="serviceAreaDescription">La Roë, en Mayenne, au cœur d’un secteur qui s’étend aux départements voisins.</p>
-            <div class="service-area-legend" role="group" aria-label="Légende de la carte">
-              <span><i class="legend-swatch legend-swatch--mayenne"></i><span data-content="mapMayenneLabel">Mayenne</span></span>
-              <span><i class="legend-swatch legend-swatch--neighbors"></i><span data-content="mapNeighborsLabel">Départements limitrophes</span></span>
-              <span><i class="legend-marker"></i><span data-content="mapRoeLabel">La Roë</span></span>
-            </div>
-            <p class="service-area-departments" data-content="serviceAreaDepartments">Loire-Atlantique · Ille-et-Vilaine · Maine-et-Loire</p>
-          </div>
-          <figure class="service-area-map">
-            <img src="assets/images/zone-intervention.svg" data-alt="serviceAreaMapAlt" alt="Carte centrée sur La Roë en Mayenne. La Mayenne, la Loire-Atlantique, l’Ille-et-Vilaine et le Maine-et-Loire sont mis en évidence.">
-            <figcaption>Contours : <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener">France GeoJSON (IGN / INSEE)</a>. Repère : <a href="https://geo.api.gouv.fr/" target="_blank" rel="noopener">API Géo</a>.</figcaption>
-          </figure>
         </div>
       </section>
     </main>
