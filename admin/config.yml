@@ -27,18 +27,71 @@ collections:
         file: "content/site.json"
         format: "json"
         fields:
-          - { label: "Bandeau tout en haut", name: "announcement", widget: "string", required: false }
-          - { label: "Nom affiché du site", name: "brandName", widget: "string" }
-          - { label: "Phrase sous le nom", name: "brandTagline", widget: "string" }
-          - { label: "Logo (facultatif — image ajoutée au dépôt)", name: "logo", widget: "image", required: false }
-          - { label: "Grand titre d’accueil", name: "heroTitle", widget: "string", hint: "Vous pouvez utiliser <br> pour aller à la ligne et <em>mot</em> pour mettre un mot en couleur." }
-          - { label: "Texte d’accueil", name: "heroDescription", widget: "text" }
-          - { label: "Texte du bouton d’accueil", name: "heroButton", widget: "string" }
-          - { label: "Photo d’accueil de secours", name: "heroImage", widget: "image", hint: "Cette image est utilisée uniquement si aucune paire avant/après n’est disponible." }
-          - { label: "Légende de la photo d’accueil", name: "heroImageCaption", widget: "string" }
-          - { label: "Lieu affiché sous la photo", name: "heroImageLocation", widget: "string" }
-          - { label: "Titre du savoir-faire", name: "introTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
-          - { label: "Présentation du savoir-faire", name: "introDescription", widget: "text" }
+          - {
+              label: "Bandeau tout en haut",
+              name: "announcement",
+              widget: "string",
+              required: false,
+            }
+          - {
+              label: "Nom affiché du site",
+              name: "brandName",
+              widget: "string",
+            }
+          - {
+              label: "Phrase sous le nom",
+              name: "brandTagline",
+              widget: "string",
+            }
+          - {
+              label: "Logo (facultatif — image ajoutée au dépôt)",
+              name: "logo",
+              widget: "image",
+              required: false,
+            }
+          - {
+              label: "Grand titre d’accueil",
+              name: "heroTitle",
+              widget: "string",
+              hint: "Vous pouvez utiliser <br> pour aller à la ligne et <em>mot</em> pour mettre un mot en couleur.",
+            }
+          - {
+              label: "Texte d’accueil",
+              name: "heroDescription",
+              widget: "text",
+            }
+          - {
+              label: "Texte du bouton d’accueil",
+              name: "heroButton",
+              widget: "string",
+            }
+          - {
+              label: "Photo d’accueil de secours",
+              name: "heroImage",
+              widget: "image",
+              hint: "Cette image est utilisée uniquement si aucune paire avant/après n’est disponible.",
+            }
+          - {
+              label: "Légende de la photo d’accueil",
+              name: "heroImageCaption",
+              widget: "string",
+            }
+          - {
+              label: "Lieu affiché sous la photo",
+              name: "heroImageLocation",
+              widget: "string",
+            }
+          - {
+              label: "Titre du savoir-faire",
+              name: "introTitle",
+              widget: "string",
+              hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur.",
+            }
+          - {
+              label: "Présentation du savoir-faire",
+              name: "introDescription",
+              widget: "text",
+            }
           - label: "Mes savoir-faire (3 blocs)"
             name: "services"
             widget: "list"
@@ -47,32 +100,154 @@ collections:
             fields:
               - { label: "Titre", name: "title", widget: "string" }
               - { label: "Description", name: "description", widget: "text" }
-          - { label: "Titre de la présentation", name: "aboutTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
-          - { label: "Mon histoire", name: "aboutText", widget: "text", hint: "Séparez les paragraphes par une ligne vide." }
-          - { label: "Titre des réalisations", name: "projectsTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
-          - { label: "Introduction aux réalisations", name: "projectsDescription", widget: "text" }
-          - { label: "Titre — construction neuve", name: "constructionTitle", widget: "string", hint: "Vous pouvez utiliser <br> pour aller à la ligne." }
-          - { label: "Introduction — construction neuve", name: "constructionIntro", widget: "text" }
-          - { label: "Détails — construction neuve", name: "constructionDetails", widget: "text" }
-          - { label: "Avantage professionnel — construction neuve", name: "constructionBenefit", widget: "text" }
-          - { label: "Titre des prestations — construction neuve", name: "constructionServicesTitle", widget: "string" }
-          - { label: "Photo avant — comparatif construction neuve", name: "constructionBeforeImage", widget: "image", required: true, media_folder: "/images/avant_apres", public_folder: "/images/avant_apres" }
-          - { label: "Texte alternatif avant — comparatif construction neuve", name: "constructionBeforeAlt", widget: "string", required: false }
-          - { label: "Photo après — comparatif construction neuve", name: "constructionAfterImage", widget: "image", required: true, media_folder: "/images/avant_apres", public_folder: "/images/avant_apres" }
-          - { label: "Texte alternatif après — comparatif construction neuve", name: "constructionAfterAlt", widget: "string", required: false }
-          - { label: "Prestation 1 — construction neuve", name: "constructionService1", widget: "string" }
-          - { label: "Prestation 2 — construction neuve", name: "constructionService2", widget: "string" }
-          - { label: "Prestation 3 — construction neuve", name: "constructionService3", widget: "string" }
-          - { label: "Titre de contact", name: "contactTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
-          - { label: "Texte de contact", name: "contactDescription", widget: "text" }
-          - { label: "Adresse e-mail", name: "email", widget: "string", required: false, hint: "Le formulaire de contact apparaît lorsque l’adresse est renseignée." }
-          - { label: "Téléphone", name: "phone", widget: "string", required: false }
-          - { label: "Zone d’intervention", name: "location", widget: "string", required: false }
-          - { label: "Titre — secteur d’intervention", name: "serviceAreaTitle", widget: "string" }
-          - { label: "Introduction — secteur d’intervention", name: "serviceAreaDescription", widget: "text" }
-          - { label: "Départements du secteur", name: "serviceAreaDepartments", widget: "string" }
-          - { label: "Texte alternatif — carte", name: "serviceAreaMapAlt", widget: "text", required: false }
-          - { label: "Texte tout en bas du site", name: "footerLine", widget: "string" }
+          - {
+              label: "Titre de la présentation",
+              name: "aboutTitle",
+              widget: "string",
+              hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur.",
+            }
+          - {
+              label: "Mon histoire",
+              name: "aboutText",
+              widget: "text",
+              hint: "Séparez les paragraphes par une ligne vide.",
+            }
+          - {
+              label: "Titre des réalisations",
+              name: "projectsTitle",
+              widget: "string",
+              hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur.",
+            }
+          - {
+              label: "Introduction aux réalisations",
+              name: "projectsDescription",
+              widget: "text",
+            }
+          - {
+              label: "Titre — construction neuve",
+              name: "constructionTitle",
+              widget: "string",
+              hint: "Vous pouvez utiliser <br> pour aller à la ligne.",
+            }
+          - {
+              label: "Introduction — construction neuve",
+              name: "constructionIntro",
+              widget: "text",
+            }
+          - {
+              label: "Détails — construction neuve",
+              name: "constructionDetails",
+              widget: "text",
+            }
+          - {
+              label: "Avantage professionnel — construction neuve",
+              name: "constructionBenefit",
+              widget: "text",
+            }
+          - {
+              label: "Titre des prestations — construction neuve",
+              name: "constructionServicesTitle",
+              widget: "string",
+            }
+          - {
+              label: "Photo avant — comparatif construction neuve",
+              name: "constructionBeforeImage",
+              widget: "image",
+              required: true,
+              media_folder: "/images/avant_apres",
+              public_folder: "/images/avant_apres",
+            }
+          - {
+              label: "Texte alternatif avant — comparatif construction neuve",
+              name: "constructionBeforeAlt",
+              widget: "string",
+              required: false,
+            }
+          - {
+              label: "Photo après — comparatif construction neuve",
+              name: "constructionAfterImage",
+              widget: "image",
+              required: true,
+              media_folder: "/images/avant_apres",
+              public_folder: "/images/avant_apres",
+            }
+          - {
+              label: "Texte alternatif après — comparatif construction neuve",
+              name: "constructionAfterAlt",
+              widget: "string",
+              required: false,
+            }
+          - {
+              label: "Prestation 1 — construction neuve",
+              name: "constructionService1",
+              widget: "string",
+            }
+          - {
+              label: "Prestation 2 — construction neuve",
+              name: "constructionService2",
+              widget: "string",
+            }
+          - {
+              label: "Prestation 3 — construction neuve",
+              name: "constructionService3",
+              widget: "string",
+            }
+          - {
+              label: "Titre de contact",
+              name: "contactTitle",
+              widget: "string",
+              hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur.",
+            }
+          - {
+              label: "Texte de contact",
+              name: "contactDescription",
+              widget: "text",
+            }
+          - {
+              label: "Adresse e-mail",
+              name: "email",
+              widget: "string",
+              required: false,
+              hint: "Le formulaire de contact apparaît lorsque l’adresse est renseignée.",
+            }
+          - {
+              label: "Téléphone",
+              name: "phone",
+              widget: "string",
+              required: false,
+            }
+          - {
+              label: "Zone d’intervention",
+              name: "location",
+              widget: "string",
+              required: false,
+            }
+          - {
+              label: "Titre — secteur d’intervention",
+              name: "serviceAreaTitle",
+              widget: "string",
+            }
+          - {
+              label: "Introduction — secteur d’intervention",
+              name: "serviceAreaDescription",
+              widget: "text",
+            }
+          - {
+              label: "Départements du secteur",
+              name: "serviceAreaDepartments",
+              widget: "string",
+            }
+          - {
+              label: "Texte alternatif — carte",
+              name: "serviceAreaMapAlt",
+              widget: "text",
+              required: false,
+            }
+          - {
+              label: "Texte tout en bas du site",
+              name: "footerLine",
+              widget: "string",
+            }
 
   - name: "realizations"
     label: "Galerie des réalisations"
@@ -87,24 +262,84 @@ collections:
             widget: "list"
             required: false
             fields:
-              - { label: "Nom de la réalisation", name: "title", widget: "string" }
-              - { label: "Texte alternatif avant", name: "beforeAlt", widget: "string", required: false }
-              - { label: "Photo avant", name: "before", widget: "image", required: true, media_folder: "/images/avant_apres", public_folder: "/images/avant_apres" }
-              - { label: "Texte alternatif après", name: "afterAlt", widget: "string", required: false }
-              - { label: "Photo après", name: "after", widget: "image", required: true, media_folder: "/images/avant_apres", public_folder: "/images/avant_apres" }
+              - {
+                  label: "Nom de la réalisation",
+                  name: "title",
+                  widget: "string",
+                }
+              - {
+                  label: "Texte alternatif avant",
+                  name: "beforeAlt",
+                  widget: "string",
+                  required: false,
+                }
+              - {
+                  label: "Photo avant",
+                  name: "before",
+                  widget: "image",
+                  required: true,
+                  media_folder: "/images/avant_apres",
+                  public_folder: "/images/avant_apres",
+                }
+              - {
+                  label: "Texte alternatif après",
+                  name: "afterAlt",
+                  widget: "string",
+                  required: false,
+                }
+              - {
+                  label: "Photo après",
+                  name: "after",
+                  widget: "image",
+                  required: true,
+                  media_folder: "/images/avant_apres",
+                  public_folder: "/images/avant_apres",
+                }
           - label: "Réalisations intérieures"
             name: "interior"
             widget: "list"
             required: false
             fields:
-              - { label: "Nom de la réalisation", name: "title", widget: "string" }
-              - { label: "Photo", name: "image", widget: "image", required: true, media_folder: "/images/interieur", public_folder: "/images/interieur" }
-              - { label: "Texte alternatif", name: "alt", widget: "string", required: false }
+              - {
+                  label: "Nom de la réalisation",
+                  name: "title",
+                  widget: "string",
+                }
+              - {
+                  label: "Photo",
+                  name: "image",
+                  widget: "image",
+                  required: true,
+                  media_folder: "/images/interieur",
+                  public_folder: "/images/interieur",
+                }
+              - {
+                  label: "Texte alternatif",
+                  name: "alt",
+                  widget: "string",
+                  required: false,
+                }
           - label: "Réalisations extérieures"
             name: "exterior"
             widget: "list"
             required: false
             fields:
-              - { label: "Nom de la réalisation", name: "title", widget: "string" }
-              - { label: "Photo", name: "image", widget: "image", required: true, media_folder: "/images/exterieur", public_folder: "/images/exterieur" }
-              - { label: "Texte alternatif", name: "alt", widget: "string", required: false }
+              - {
+                  label: "Nom de la réalisation",
+                  name: "title",
+                  widget: "string",
+                }
+              - {
+                  label: "Photo",
+                  name: "image",
+                  widget: "image",
+                  required: true,
+                  media_folder: "/images/exterieur",
+                  public_folder: "/images/exterieur",
+                }
+              - {
+                  label: "Texte alternatif",
+                  name: "alt",
+                  widget: "string",
+                  required: false,
+                }
