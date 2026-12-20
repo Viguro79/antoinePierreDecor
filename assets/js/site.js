@@ -16,12 +16,14 @@ const fallbackContent = {
   constructionDetails: 'Une façade soigneusement réalisée, un porche d’entrée mis en valeur ou encore un muret travaillé avec goût… Ce sont ces détails qui donnent du caractère à votre maison et valorisent votre bien immobilier dès le premier jour.',
   constructionBenefit: 'Faire appel à un professionnel dès la construction, c’est aussi bénéficier d’une meilleure organisation du chantier et d’un résultat harmonieux, durable et parfaitement intégré à votre projet.',
   constructionServicesTitle: 'Antoine Pierre Décor vous accompagne dans vos projets de finitions extérieures :',
+  constructionBeforeImage: 'images/avant_apres/realisation1_avant.jpg',
+  constructionBeforeAlt: 'Façade avant les travaux',
+  constructionAfterImage: 'images/avant_apres/realisation1_apres.jpg',
+  constructionAfterAlt: 'Façade après les travaux',
   constructionService1: 'Façades complètes',
   constructionService2: 'Porches et entrées de maison',
   constructionService3: 'Murets et éléments décoratifs',
-  constructionIntervention: 'Nous intervenons sur les constructions neuves en <strong>Loire-Atlantique (44)</strong>, <strong>Ille-et-Vilaine (35)</strong> et <strong>Mayenne (53)</strong>, en coordination avec votre constructeur ou votre maître d’œuvre, afin de respecter au mieux le planning de votre chantier.',
-  constructionCta: 'N’attendez pas la fin de votre construction pour penser aux finitions : elles font toute la différence !',
-  constructionButton: 'Parler de mon projet',
+
   serviceAreaTitle: 'Secteur d’intervention',
   serviceAreaDescription: 'La Roë, en Mayenne, au cœur d’un secteur qui s’étend aux départements voisins.',
   serviceAreaDepartments: 'Loire-Atlantique · Ille-et-Vilaine · Maine-et-Loire',
@@ -158,6 +160,24 @@ function renderProjects(realizations) {
   });
 }
 
+function renderConstructionComparison(data) {
+  const frame = document.getElementById('construction-comparison');
+  if (!data.constructionBeforeImage || !data.constructionAfterImage) {
+    frame.replaceChildren();
+    frame.hidden = true;
+    return;
+  }
+
+  frame.hidden = false;
+  frame.replaceChildren(createComparison({
+    title: 'Construction neuve',
+    before: data.constructionBeforeImage,
+    after: data.constructionAfterImage,
+    beforeAlt: data.constructionBeforeAlt,
+    afterAlt: data.constructionAfterAlt
+  }));
+}
+
 function renderHeroComparison(realizations) {
   const project = Array.isArray(realizations.beforeAfter)
     ? realizations.beforeAfter.find((item) => item.before && item.after)
@@ -224,6 +244,7 @@ function setContent(data, realizations) {
     <article class="service-card"><span class="service-number">0${index + 1}</span><h3>${service.title}</h3><p>${service.description}</p></article>`).join('');
 
   renderProjects(realizations);
+  renderConstructionComparison(data);
   document.title = `${data.brandName || fallbackContent.brandName} — ${data.brandTagline || 'Enduit imitation pierre'}`;
 }
 

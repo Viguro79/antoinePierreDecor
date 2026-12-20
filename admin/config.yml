@@ -56,11 +56,13 @@ collections:
           - { label: "Détails — construction neuve", name: "constructionDetails", widget: "text" }
           - { label: "Avantage professionnel — construction neuve", name: "constructionBenefit", widget: "text" }
           - { label: "Titre des prestations — construction neuve", name: "constructionServicesTitle", widget: "string" }
+          - { label: "Photo avant — comparatif construction neuve", name: "constructionBeforeImage", widget: "image", required: true, media_folder: "/images/avant_apres", public_folder: "/images/avant_apres" }
+          - { label: "Texte alternatif avant — comparatif construction neuve", name: "constructionBeforeAlt", widget: "string", required: false }
+          - { label: "Photo après — comparatif construction neuve", name: "constructionAfterImage", widget: "image", required: true, media_folder: "/images/avant_apres", public_folder: "/images/avant_apres" }
+          - { label: "Texte alternatif après — comparatif construction neuve", name: "constructionAfterAlt", widget: "string", required: false }
           - { label: "Prestation 1 — construction neuve", name: "constructionService1", widget: "string" }
           - { label: "Prestation 2 — construction neuve", name: "constructionService2", widget: "string" }
           - { label: "Prestation 3 — construction neuve", name: "constructionService3", widget: "string" }
-          - { label: "Zones d’intervention — construction neuve", name: "constructionIntervention", widget: "text", hint: "Vous pouvez utiliser <strong>texte</strong> pour mettre les départements en valeur." }
-          - { label: "Phrase finale — construction neuve", name: "constructionCta", widget: "text" }
           - { label: "Titre de contact", name: "contactTitle", widget: "string", hint: "<br> pour un retour à la ligne, <em>mot</em> pour mettre un mot en couleur." }
           - { label: "Texte de contact", name: "contactDescription", widget: "text" }
           - { label: "Adresse e-mail", name: "email", widget: "string", required: false, hint: "Le formulaire de contact apparaît lorsque l’adresse est renseignée." }
@@ -73,7 +75,6 @@ collections:
           - { label: "Libellé départements limitrophes — carte", name: "mapNeighborsLabel", widget: "string", required: false }
           - { label: "Libellé La Roë — carte", name: "mapRoeLabel", widget: "string", required: false }
           - { label: "Texte alternatif — carte", name: "serviceAreaMapAlt", widget: "text", required: false }
-          - { label: "Texte du bouton — construction neuve", name: "constructionButton", widget: "string" }
           - { label: "Texte tout en bas du site", name: "footerLine", widget: "string" }
 
   - name: "realizations"
