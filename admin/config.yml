@@ -6,7 +6,7 @@ backend:
   repo: Viguro79/antoinePierreDecor
   branch: main
   auth_type: additions
-  base_url: https://sveltia-cms-auth.vincent-guerinrousteau.workers.dev
+  base_url: sveltia-cms-additions.vincent-guerinrousteau.workers.dev
 
 site_url: https://Viguro79.github.io/antoinePierreDecor
 display_url: https://Viguro79.github.io/antoinePierreDecor
