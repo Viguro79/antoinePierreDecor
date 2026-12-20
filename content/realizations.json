@@ -1,14 +1,14 @@
 {
   "beforeAfter": [
     {
-      "title": "Vieille grange",
+      "title": "Maison rénovée",
       "beforeAlt": "",
       "before": "images/avant_apres/realisation1_avant.jpg",
       "afterAlt": "",
       "after": "images/avant_apres/realisation1_apres.jpg"
     },
     {
-      "title": "Maison moderne",
+      "title": "Maison neuve",
       "beforeAlt": "",
       "before": "images/avant_apres/constructionNeuve_avant.jpg",
       "afterAlt": "",
@@ -36,14 +36,14 @@
       "after": "images/avant_apres/real2_apres.jpg"
     },
     {
-      "title": "Vieille maison",
+      "title": "Maison rénovée",
       "beforeAlt": "",
       "before": "images/avant_apres/VieilleMaison_avant.jpg",
       "afterAlt": "",
       "after": "images/avant_apres/VieilleMaison_apres.jpg"
     },
     {
-      "title": "Un nouveau charme",
+      "title": "Un nouveau charme pour cette longère",
       "beforeAlt": "",
       "before": "images/avant_apres/unCharmeNouveau_avant.jpg",
       "afterAlt": "",
@@ -57,7 +57,7 @@
       "after": "images/avant_apres/ancienneGrange_apres.jpg"
     },
     {
-      "title": "Maison bretonne",
+      "title": "Nouveau style pour cette maison",
       "beforeAlt": "",
       "before": "images/avant_apres/maisonBretonne_avant.jpg",
       "afterAlt": "",
@@ -76,34 +76,34 @@
       "alt": ""
     },
     {
-      "title": "Douche",
+      "title": "Future cave en imitation briques",
       "image": "images/interieur/douche.jpg",
       "alt": ""
     },
     {
-      "title": "Porte",
+      "title": "Style : Pierre vue",
       "image": "images/interieur/Real3_interieur.jpg",
       "alt": ""
     },
     {
-      "title": "Mur de cuisine",
+      "title": "Mur de cuisine imitation vieilles briques",
       "image": "images/interieur/cuisine.jpg",
       "alt": ""
     },
     {
-      "title": "Salon",
+      "title": "Salon style \" moderne \" avec joint fin",
       "image": "images/interieur/salon.jpg",
       "alt": ""
     }
   ],
   "exterior": [
     {
-      "title": "Style ancien",
+      "title": "Maison rénovée",
       "image": "images/exterieur/realisation4_exterieur.jpg",
       "alt": ""
     },
     {
-      "title": "Style moderne",
+      "title": "Style moderne imitation brique",
       "image": "images/exterieur/realisation6_ext.jpg",
       "alt": ""
     }
