@@ -112,12 +112,17 @@
   .nav-dropdown { width: 100%; }
   .nav-submenu { position: static; min-width: 0; margin-top: 10px; padding: 4px 0 4px 12px; border: 0; border-left: 1px solid #c8c2b6; background: transparent; box-shadow: none; }
   .nav-submenu a { padding: 9px 12px; }
+  .projects-grid { grid-template-columns: 1fr; gap: 24px; }
+  .project-card { width: 100%; min-width: 0; }
   .project-category { margin-top: 38px; scroll-margin-top: 18px; }
+  .project-image-wrap, .project-card:nth-child(n) .project-image-wrap { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+  .project-comparison { isolation: isolate; }
   .gallery-filters { gap: 7px; margin-bottom: 30px; }
   .gallery-filters button { padding: 8px 11px; }
   .comparison-label { top: 9px; min-width: 64px; padding: 8px 9px 7px; font-size: 8px; }
   .comparison-label--before { left: 9px; }
   .comparison-label--after { right: 9px; }
+  .project-comparison input[type="range"] { max-width: 100%; touch-action: pan-y; }
   .service-area { grid-template-columns: 1fr; gap: 18px; margin: 50px 0 0; padding: 24px 18px; }
   .service-area-legend { flex-direction: row; flex-wrap: wrap; gap: 12px; }
   .construction-callout { grid-template-columns: 1fr; gap: 30px; padding: 58px var(--pad); }
