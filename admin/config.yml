@@ -5,6 +5,7 @@ backend:
   name: github
   repo: Viguro79/antoinePierreDecor
   branch: main
+  base_url: https://sveltia-cms-auth.vincent-guerinrousteau.workers.dev
 
 site_url: https://Viguro79.github.io/antoinePierreDecor
 display_url: https://Viguro79.github.io/antoinePierreDecor
