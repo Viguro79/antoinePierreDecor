@@ -3,11 +3,11 @@
 # son URL comme propriété base_url sous backend (voir README.md).
 backend:
   name: github
-  repo: VOTRE-NOM-GITHUB/VOTRE-DEPOT
+  repo: Viguro79/antoinePierreDecor
   branch: main
 
-site_url: https://VOTRE-NOM-GITHUB.github.io/blogPro
-display_url: https://VOTRE-NOM-GITHUB.github.io/blogPro
+site_url: https://Viguro79.github.io/antoinePierreDecor
+display_url: https://Viguro79.github.io/antoinePierreDecor
 locale: fr
 media_folder: "/images/uploads"
 public_folder: "/images/uploads"
