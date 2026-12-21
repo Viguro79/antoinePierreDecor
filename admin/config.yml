@@ -10,7 +10,7 @@ backend:
 
 site_url: https://www.antoinepierredecor.fr
 display_url: https://www.antoinepierredecor.fr
-locale: en
+locale: fr
 media_folder: "/images/uploads"
 public_folder: "/images/uploads"
 publish_mode: simple
