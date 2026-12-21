@@ -8,8 +8,8 @@ backend:
   auth_type: additions
   base_url: https://sveltia-cms-additions.vincent-guerinrousteau.workers.dev
 
-site_url: https://Viguro79.github.io/antoinePierreDecor
-display_url: https://Viguro79.github.io/antoinePierreDecor
+site_url: https://www.antoinepierredecor.fr
+display_url: https://www.antoinepierredecor.fr
 locale: fr
 media_folder: "/images/uploads"
 public_folder: "/images/uploads"
