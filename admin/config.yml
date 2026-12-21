@@ -208,7 +208,7 @@ collections:
               name: "email",
               widget: "string",
               required: false,
-              hint: "Le formulaire de contact apparaît lorsque l’adresse est renseignée.",
+              hint: "Cette adresse s’affiche comme lien direct. Le formulaire Web3Forms fonctionne indépendamment de ce champ.",
             }
           - {
               label: "Téléphone",

@@ -293,9 +293,6 @@
             <a class="contact-email" data-email-link
               ><span data-content="email"></span><span>↗</span></a
             >
-            <p id="contact-unavailable" hidden>
-              Les coordonnées seront bientôt disponibles.
-            </p>
             <div class="contact-details">
               <div>
                 <span>TÉLÉPHONE</span
@@ -307,9 +304,11 @@
               </div>
             </div>
           </div>
-          <form class="contact-form" id="contact-form">
-            <label for="name">Votre nom</label
-            ><input
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="21c076de-f4a9-4157-bd72-5177bfdf571e">
+            <input type="hidden" name="subject" value="Demande de contact">
+            <label for="name">Votre nom</label>
+            <input
               id="name"
               name="name"
               type="text"
@@ -333,10 +332,9 @@
             ><button type="submit" class="button button-dark">
               <span>Envoyer ma demande</span><span class="button-arrow">↗</span>
             </button>
-            <p class="form-note" id="form-note"></p>
+            <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
             <p class="form-privacy">
-              Votre message ouvrira votre logiciel de messagerie. Aucune donnée
-              n’est stockée sur ce site.
+              Votre message sera traité par Web3Forms et transmis à Antoine Pierre Décor pour répondre à votre demande.
             </p>
           </form>
         </div>

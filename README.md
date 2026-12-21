@@ -27,7 +27,7 @@ Le logo de Antoine Pierre Décor est fourni à la racine dans `logo.jpg` et affi
 
 ## Formulaire de contact
 
-Le formulaire ouvre le logiciel de messagerie du visiteur et prépare un e-mail à l’adresse configurée dans le champ **Adresse e-mail**. Il n’envoie ni ne stocke des messages sur le site. Pour recevoir des messages même si le visiteur n’a pas de logiciel de messagerie configuré, il faudra plus tard connecter un service de formulaire dédié.
+Le formulaire envoie les demandes à Web3Forms sans rediriger le visiteur ; un message de succès ou d’erreur apparaît sur la page. L’objet envoyé inclut le nom saisi. La clé Web3Forms est configurée dans le formulaire de `index.html` et peut être renouvelée depuis le tableau de bord Web3Forms. Le champ **Adresse e-mail** contrôle uniquement l’affichage du lien e-mail direct ; l’envoi du formulaire est indépendant.
 
 ## Nom de domaine
 

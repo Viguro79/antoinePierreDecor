@@ -286,8 +286,6 @@ function setContent(data, realizations) {
   const hasEmail = Boolean(data.email && data.email.trim());
   emailLink.hidden = !hasEmail;
   if (hasEmail) emailLink.href = `mailto:${data.email.trim()}`;
-  document.getElementById("contact-form").hidden = !hasEmail;
-  document.getElementById("contact-unavailable").hidden = hasEmail;
   const phoneLink = document.querySelector("[data-phone-link]");
   phoneLink.closest("div").hidden = !data.phone;
   if (data.phone) phoneLink.href = `tel:${data.phone.replace(/[^+\d]/g, "")}`;
@@ -351,18 +349,41 @@ nav.querySelectorAll("a").forEach((link) =>
   }),
 );
 
-document.getElementById("contact-form").addEventListener("submit", (event) => {
+document.getElementById("contact-form").addEventListener("submit", async (event) => {
   event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const subject = encodeURIComponent(`Demande de projet — ${data.get("name")}`);
-  const body = encodeURIComponent(
-    `Bonjour,\n\n${data.get("project")}\n\n${data.get("name")}\n${data.get("email")}`,
-  );
-  const address = document
-    .querySelector("[data-email-link]")
-    .getAttribute("href")
-    .replace("mailto:", "");
-  document.getElementById("form-note").textContent =
-    "Votre logiciel de messagerie va s’ouvrir pour envoyer votre message.";
-  window.location.href = `mailto:${address}?subject=${subject}&body=${body}`;
+  const form = event.currentTarget;
+  const formData = new FormData(form);
+  const name = String(formData.get("name") || "")
+    .trim()
+    .replace(/\s+/g, " ")
+    .slice(0, 100);
+  formData.set("subject", `Demande de contact — ${name || "nouveau client"}`);
+
+  const status = document.getElementById("form-note");
+  const submitButton = form.querySelector('button[type="submit"]');
+  const submitLabel = submitButton.querySelector("span");
+  const originalLabel = submitLabel.textContent;
+  submitButton.disabled = true;
+  submitLabel.textContent = "Envoi en cours…";
+  status.textContent = "Envoi de votre demande…";
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: formData,
+      headers: { Accept: "application/json" },
+    });
+    const result = await response.json();
+    if (!response.ok || !result.success) throw new Error("Échec de l’envoi");
+
+    form.reset();
+    status.textContent =
+      "Merci, votre demande a bien été envoyée. Je vous répondrai dès que possible.";
+  } catch {
+    status.textContent =
+      "L’envoi a échoué. Réessayez ou contactez-moi directement par e-mail.";
+  } finally {
+    submitButton.disabled = false;
+    submitLabel.textContent = originalLabel;
+  }
 });

@@ -31,7 +31,6 @@
   background: #eee9e1;
 }
 .contact-email[hidden],
-.contact-form[hidden],
 .contact-details [hidden] {
   display: none;
 }
