@@ -26,6 +26,12 @@
 .hero-image {
   filter: saturate(0.7);
 }
+.hero-signature {
+  max-width: 440px;
+  margin: 14px 0 0;
+  color: var(--rust);
+  font: italic clamp(18px, 2vw, 24px) / 1.45 var(--serif);
+}
 .hero-image[src="logo.jpg"] {
   object-fit: contain;
   background: #eee9e1;
@@ -400,6 +406,10 @@
 }
 
 @media (max-width: 600px) {
+  .hero-signature {
+    margin-top: 12px;
+    font-size: clamp(18px, 5vw, 22px);
+  }
   .about {
     grid-template-columns: 1fr;
   }

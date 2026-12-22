@@ -50,10 +50,9 @@ collections:
               required: false,
             }
           - {
-              label: "Grand titre d’accueil",
-              name: "heroTitle",
+              label: "Signature sous le nom du site",
+              name: "heroSignature",
               widget: "string",
-              hint: "Vous pouvez utiliser <br> pour aller à la ligne et <em>mot</em> pour mettre un mot en couleur.",
             }
           - {
               label: "Texte d’accueil",

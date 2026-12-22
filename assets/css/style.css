@@ -99,6 +99,7 @@ img {
   position: relative;
 }
 .hero-copy {
+  container-type: inline-size;
   padding: 16px 0 0;
 }
 .hero h1,
@@ -113,10 +114,16 @@ img {
   margin: 0;
 }
 .hero h1 {
-  font-size: clamp(52px, 6.3vw, 88px);
-  max-width: 610px;
+  width: 100%;
+  max-width: 100%;
+  font-size: clamp(24px, 3.8vw, 58px);
+  line-height: 1.04;
 }
-.hero h1 em,
+@supports (font-size: 1cqw) {
+  .hero h1 {
+    font-size: clamp(24px, 11.2cqw, 64px);
+  }
+}
 .intro h2 em,
 .about h2 em,
 .projects h2 em,
@@ -129,7 +136,7 @@ img {
   line-height: 1.9;
   color: #69675f;
   max-width: 370px;
-  margin: 25px 0 28px;
+  margin: 16px 0 28px;
 }
 .button {
   display: inline-flex;
@@ -541,12 +548,9 @@ img {
   .hero-copy {
     padding: 0;
   }
-  .hero h1 {
-    font-size: clamp(49px, 14vw, 71px);
-  }
   .hero-description {
     font-size: 12px;
-    margin: 18px 0 22px;
+    margin: 14px 0 22px;
   }
   .hero-image-wrap {
     height: 340px;

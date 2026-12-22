@@ -2,7 +2,7 @@ const fallbackContent = {
   announcement: "ANTOINE PIERRE DÉCOR · L’ART DE L’ENDUIT IMITATION PIERRE",
   brandName: "Antoine Pierre Décor",
   brandTagline: "L’art de l’enduit imitation pierre",
-  heroTitle: "L’élégance de la pierre,<br><em>le geste en plus.</em>",
+  heroSignature: "L’élégance de la pierre, le geste en plus.",
   heroDescription:
     "Je transforme vos murs, façades et espaces de vie grâce à l’enduit imitation pierre : un décor minéral façonné à la main, adapté à votre style et à votre projet.",
   heroButton: "DÉCOUVRIR LES RÉALISATIONS",
