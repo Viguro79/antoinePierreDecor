@@ -15,8 +15,17 @@ media_folder: "/images/uploads"
 public_folder: "/images/uploads"
 publish_mode: simple
 
-media_library:
-  name: default
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2048
+        svg:
+          optimize: true
 
 collections:
   - name: "pages"
