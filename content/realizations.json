@@ -94,6 +94,11 @@
       "title": "Salon style \" moderne \" avec joint fin",
       "image": "images/interieur/salon.jpg",
       "alt": ""
+    },
+    {
+      "title": "Cave voûtée en imitation briques",
+      "image": "/images/interieur/1000006355.webp",
+      "alt": ""
     }
   ],
   "exterior": [
@@ -110,6 +115,16 @@
     {
       "title": "Maison moderne",
       "image": "/images/exterieur/1000068054.webp",
+      "alt": ""
+    },
+    {
+      "title": "Maison moderne",
+      "image": "/images/exterieur/1000068725.webp",
+      "alt": ""
+    },
+    {
+      "title": "Maison moderne",
+      "image": "/images/exterieur/1000006328.webp",
       "alt": ""
     }
   ]
